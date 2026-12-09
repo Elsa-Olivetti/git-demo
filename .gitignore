@@ -1,0 +1,9 @@
+/private-data/
+/outputs/
+.env
+.Rproj.user/
+.Rhistory
+.RData
+__pycache__/
+.venv/
+.DS_Store
